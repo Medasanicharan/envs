@@ -1,0 +1,6 @@
+[submodule "dev"]
+	path = dev
+	url = https://github.com/Medasanicharan/dev.git
+[submodule "prod"]
+	path = prod
+	url = https://github.com/Medasanicharan/prod.git
